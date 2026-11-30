@@ -1,0 +1,38 @@
+{
+  "name": "fifo-lifo-cogs-1125a-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for simultaneous FIFO, LIFO, and Moving/Periodic Weighted-Average inventory valuation, freight/tariff landed-cost allocation, IRS Form 1125-A tie-out with 2026 $32M IRC §263A exemption check, ASC 330 LCNRV flags, and balanced QBO/Xero/NetSuite ERP journal entries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "fifo-lifo-cogs-1125a": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fifo",
+    "lifo",
+    "inventory-valuation",
+    "cogs",
+    "form-1125-a",
+    "asc-330",
+    "ecommerce-accounting",
+    "accounting",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://cogssheet.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/fifo-lifo-cogs-1125a-cli.git"
+  }
+}

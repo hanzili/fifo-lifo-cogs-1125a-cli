@@ -1,0 +1,26 @@
+ID,Date,SKU,ProductName,Type,Qty,UnitCost,LandedCost,ShipmentRef,UnitWeightKg,SellingPrice,DisposalCost,DaysOnHand,Notes
+POOL-Q1,2026-02-14,POOL-Q1,Q1 Ningbo -> Los Angeles FCL Ocean + Section 301 Duty + MPF/HMF,LANDED_POOL,1,0.00,12425.00,CNTR-2601,,,,,Freight $4650 + Duty $6825 + 3PL Receiving $950
+POOL-Q3,2026-08-19,POOL-Q3,Q3 Shenzhen -> Savannah Peak-Season Ocean + Tariff + Broker Fees,LANDED_POOL,1,0.00,15475.00,CNTR-2603,,,,,Freight $5900 + Tariff $8450 + Broker/Receiving $1125
+TX-001,2026-01-01,TRAIL-PACK-40L,40L Ultralight Alpine Pack,OPENING,420,24.50,1260.00,,1.25,129.00,24.50,72,2025 Dec 31 audited closing layer
+TX-002,2026-02-14,TRAIL-PACK-40L,40L Ultralight Alpine Pack,PURCHASE,900,26.80,0.00,CNTR-2601,1.25,,,,PO-2026-104 (FOB Ningbo)
+TX-003,2026-05-20,TRAIL-PACK-40L,40L Ultralight Alpine Pack,SALE,760,0.00,0.00,,1.25,,,,H1 Shopify + Amazon FBA shipments
+TX-004,2026-06-08,TRAIL-PACK-40L,40L Ultralight Alpine Pack,RETURN,18,0.00,0.00,,1.25,,,,Sellable customer returns inspected & restocked
+TX-005,2026-08-19,TRAIL-PACK-40L,40L Ultralight Alpine Pack,PURCHASE,1100,29.90,0.00,CNTR-2603,1.25,,,,PO-2026-219 Peak Q4 replenishment
+TX-006,2026-11-28,TRAIL-PACK-40L,40L Ultralight Alpine Pack,SALE,940,0.00,0.00,,1.25,,,,Q3-BFCM Shopify & Wholesale shipments
+TX-007,2026-12-31,TRAIL-PACK-40L,40L Ultralight Alpine Pack,SHRINKAGE,12,0.00,0.00,,1.25,,,,Dec 31 physical warehouse count variance / water damage
+TX-008,2026-01-01,TI-STOVE-PRO,Titanium Pocket Camp Stove,OPENING,600,11.20,840.00,,0.32,49.00,11.20,58,Opening stock Jan 1
+TX-009,2026-02-14,TI-STOVE-PRO,Titanium Pocket Camp Stove,PURCHASE,1400,12.40,0.00,CNTR-2601,0.32,,,,PO-2026-105 shared container
+TX-010,2026-06-30,TI-STOVE-PRO,Titanium Pocket Camp Stove,SALE,1250,0.00,0.00,,0.32,,,,H1 Amazon FBA + DTC orders
+TX-011,2026-09-12,TI-STOVE-PRO,Titanium Pocket Camp Stove,PURCHASE,850,14.10,2150.00,,0.32,,,,PO-2026-244 Air freight restock for holiday rush
+TX-012,2026-12-18,TI-STOVE-PRO,Titanium Pocket Camp Stove,SALE,1020,0.00,0.00,,0.32,,,,H2 FBA & REI wholesale shipments
+TX-013,2026-12-31,TI-STOVE-PRO,Titanium Pocket Camp Stove,SHRINKAGE,8,0.00,0.00,,0.32,,,,FBA unfulfillable damaged units written off
+TX-014,2026-01-01,MERINO-BASE-M,Merino 250g Thermal Baselayer,OPENING,310,18.50,465.00,,0.45,84.00,16.80,95,Opening stock Jan 1
+TX-015,2026-02-14,MERINO-BASE-M,Merino 250g Thermal Baselayer,PURCHASE,650,19.90,0.00,CNTR-2601,0.45,,,,PO-2026-108
+TX-016,2026-07-15,MERINO-BASE-M,Merino 250g Thermal Baselayer,SALE,520,0.00,0.00,,0.45,,,,Spring/Summer shoulder season sales
+TX-017,2026-08-19,MERINO-BASE-M,Merino 250g Thermal Baselayer,PURCHASE,700,22.40,0.00,CNTR-2603,0.45,,,,PO-2026-222 Winter wool price spike
+TX-018,2026-12-10,MERINO-BASE-M,Merino 250g Thermal Baselayer,SALE,680,0.00,0.00,,0.45,,,,Q4 winter apparel rush
+TX-019,2026-12-22,MERINO-BASE-M,Merino 250g Thermal Baselayer,RETURN,14,0.00,0.00,,0.45,,,,Size exchange restocked in A-grade condition
+TX-020,2026-01-01,SOLAR-LANTERN-V1,Gen-1 Collapsible Solar Lantern (Clearance),OPENING,240,15.80,480.00,,0.65,18.50,5.10,248,Prior-gen SKU carried into 2026
+TX-021,2026-02-14,SOLAR-LANTERN-V1,Gen-1 Collapsible Solar Lantern (Clearance),PURCHASE,400,16.40,0.00,CNTR-2601,0.65,,,,Final factory run before Gen-2 launch
+TX-022,2026-09-30,SOLAR-LANTERN-V1,Gen-1 Collapsible Solar Lantern (Clearance),SALE,285,0.00,0.00,,0.65,,,,Markdown clearance sales
+TX-023,2026-12-31,SOLAR-LANTERN-V1,Gen-1 Collapsible Solar Lantern (Clearance),SHRINKAGE,5,0.00,0.00,,0.65,,,,Battery swelling QC disposal

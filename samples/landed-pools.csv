@@ -1,0 +1,3 @@
+ID,ShipmentRef,Date,Description,Freight,DutyTariff,OtherReceiving
+POOL-Q1,CNTR-2601,2026-02-14,Q1 Ningbo -> Los Angeles FCL Ocean + Section 301 Duty + MPF/HMF,4650.00,6825.00,950.00
+POOL-Q3,CNTR-2603,2026-08-19,Q3 Shenzhen -> Savannah Peak-Season Ocean + Tariff + Broker Fees,5900.00,8450.00,1125.00
